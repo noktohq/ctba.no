@@ -68,6 +68,77 @@ details p{margin-top:12px}
 footer{border-top:1px solid #444;border-bottom:0;padding:30px 0}
 @media(max-width:900px){.levels{grid-template-columns:1fr 1fr;gap:30px 0}article:nth-child(3){border:none;padding-left:0}.actions{gap:18px}.join{gap:16px}.hero{min-height:520px}}
 @media(max-width:720px){header{padding:17px 0}nav a:first-child{display:none}.outline{gap:14px;padding:7px 13px}.hero{display:flex;flex-direction:column;align-items:stretch;padding:54px 0 18px}.art{width:min(90%,360px);margin:18px auto 0}h1{font-size:14.5vw;margin:23px 0}.eyebrow,small,footer{font-size:10px}.actions{flex-wrap:wrap;margin-top:25px}.join{font-size:15px;padding:13px 16px}.more{font-size:14px}.exercise,.levels{display:block}article,article:nth-child(3){border:0;border-top:1px solid #333;padding:20px 0}.levels{margin:25px 0 0}.exercise>div+div{margin-top:30px}section{padding:40px 0}.title small{display:none}footer{flex-wrap:wrap;gap:10px}}
+
+body{background:#050505}
+.wrap{width:min(89%,1480px)}
+header{padding:25px 0;border-color:#ffffff26}
+.logo{width:108px;height:41px}
+.logo img{top:-49px}
+.hero{grid-template-columns:53% 47%;min-height:min(80svh,950px);padding:clamp(38px,4vw,78px) 0}
+h1{font-size:min(8.12vw,135px);letter-spacing:-.062em;line-height:.955;font-weight:900;margin:29px 0 26px -.048em}
+h1 span{display:block;white-space:nowrap}
+h1 span+span{color:#dedede;background:linear-gradient(165deg,#fff 6%,#e5e5e5 41%,#818184 108%);background-clip:text;-webkit-text-fill-color:transparent}
+.eyebrow{letter-spacing:.15em;color:#d1d1d1;font-size:12px}
+.eyebrow:before{width:7px;height:7px;border-radius:50%;background:white;box-shadow:0 0 13px #fff9}
+.copy p{line-height:1.55;font-size:clamp(17px,1.33vw,21px);max-width:25em;color:#b9b9bd}
+.art{isolation:isolate;background:radial-gradient(closest-side,#1a1b1d 0%,#101113 50%,transparent 100%);margin:0 -6% 0 -4%}
+.art:before,.art:after{color:#717177;font-size:16px;top:6%;left:8%}
+.art:after{left:auto;right:8%;bottom:auto}
+canvas{width:100%;aspect-ratio:1;mask-image:radial-gradient(ellipse,#000 62%,transparent 74%)}
+#motion{position:absolute;right:6%;bottom:3%;width:44px;height:44px;border-radius:50%;border:1px solid #404044;background:#101010;color:white;cursor:pointer;transition:background .25s,border-color .25s}
+#motion:hover{background:#222;border-color:#aaa}
+#motion:before{content:'';display:block;width:4px;height:11px;border-inline:2px solid;margin:auto}
+#motion.off:before{width:0;height:0;border:6px solid transparent;border-left:9px solid white;transform:translateX(4px)}
+.outline,.join{border-radius:7px;transition:box-shadow .25s,background .25s,border-color .25s}
+.join{box-shadow:0 3px 24px #ffffff10;background:linear-gradient(170deg,#fff,#e8e8ea);color:#080808}
+.join:hover{box-shadow:0 0 30px #ffffff2b}
+.join span,.outline span{transition:transform .3s;display:inline-block}
+.join:hover span,.outline:hover span{transform:translate(2px,-2px)}
+section{border-color:#303033;padding:clamp(45px,5vw,84px) 0}
+.levels{gap:12px}
+.levels article{position:relative;background:linear-gradient(145deg,#141416,#0a0a0b 72%);border:1px solid #2c2c2e;padding:clamp(16px,1.7vw,28px);border-radius:12px;overflow:hidden;transition:border-color .4s}
+.levels article:hover{border-color:#747476}
+.levels svg{display:block;width:55px;height:55px;margin-bottom:34px;color:#e4e4e7}
+article p,.exercise p{line-height:1.6;color:#b5b5b9}
+h3{font-size:clamp(20px,1.65vw,28px);letter-spacing:-.035em}
+.exercise{grid-template-columns:1fr 1.08fr;gap:8%;align-items:start}
+.exercise h2{font-size:clamp(34px,3.5vw,56px)}
+.orders{margin-top:30px;width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.orders td,.orders th{padding:11px 0;text-align:left;border-bottom:1px solid #29292b}
+.orders td:last-child,.orders th:last-child{text-align:right}
+.orders th{color:#aaa;font:12px monospace;letter-spacing:.08em;text-transform:uppercase}
+.orders tr:nth-child(3){color:#aaa}
+.review{border:1px solid #353537;background:#0d0d0e;border-radius:14px;padding:clamp(20px,2.4vw,38px)}
+.review details{margin:0;padding:0;border-color:#303033}
+.review summary{list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:18px 0;font-weight:500}
+summary::-webkit-details-marker{display:none}
+.review summary:after{content:'+';font:20px monospace;color:#ccc}
+.review details[open] summary:after{content:'−'}
+.review details p{margin:0;padding-bottom:20px}
+.review small{display:block;margin-bottom:16px}
+.review>p{margin-top:14px;font-size:14px}
+.review a{text-decoration:underline;text-underline-offset:4px;color:white}
+@media(min-width:721px) and (max-width:1050px){.actions{gap:15px;flex-wrap:wrap}.hero{min-height:560px}.levels{grid-template-columns:1fr 1fr}.art{margin:0 -5%}.copy p{max-width:95%}}
+@media(max-width:720px){
+ header{padding:17px 0}.logo{width:92px;height:35px}.logo img{top:-42px}
+ .hero{min-height:0;padding:47px 0 14px}.eyebrow{font-size:10px}
+ h1{font-size:14.8vw;margin:22px 0}.copy p{font-size:16px}
+ .actions{gap:17px;margin-top:24px}.join{font-size:14px;gap:12px;padding:12px 16px}
+ .more{font-size:13px}.art{width:min(108%,460px);align-self:center;margin:12px 0 0}
+ .levels article{margin-bottom:10px;padding:22px}.levels svg{float:right;width:40px;height:40px;margin:0 0 10px 10px}
+ .exercise .review{margin-top:28px}.review summary{font-size:16px}
+ .orders{font-size:14px}#motion{bottom:5%;right:5%}
+}
+@media(prefers-reduced-motion:no-preference){
+ html{scroll-behavior:smooth}
+ @keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+ .copy>*{animation:enter .62s cubic-bezier(.2,.65,.25,1) backwards}
+ .copy h1{animation-delay:.07s}.copy p{animation-delay:.15s}.actions{animation-delay:.22s}
+ details[open] p{animation:enter .28s ease-out}
+ @keyframes trace{from{stroke-dashoffset:110}to{stroke-dashoffset:0}}
+ article:hover svg *{stroke-dasharray:110;animation:trace 1s ease-out}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.join:hover span,.outline:hover span{transform:none}}
 </style>
 </head>
 <body><div class="wrap">
@@ -75,39 +146,131 @@ footer{border-top:1px solid #444;border-bottom:0;padding:30px 0}
 <main>
 <div class="hero">
 <div class="copy"><div class="eyebrow">Cut The Bullshit Academy</div>
-<h1>BYGG DET.<br>BEVIS DET.</h1>
+<h1><span>BYGG DET.</span> <span>BEVIS DET.</span></h1>
 <p>Lær AI, utvikling og automatisering på norsk. Bygg din egen app og vis at den virker med tester andre kan gjenta.</p>
 <div class="actions"><a class="join" href="https://discord.gg/pZDSAzxWQe">Bli med gratis <span class="arrow" aria-hidden="true">↗</span></a><a class="more" href="#oppgave">Prøv første oppgave ↓</a></div></div>
-<div class="art" aria-hidden="true"><canvas width="1260" height="1170"></canvas></div>
+<div class="art"><canvas width="1160" height="1160" aria-hidden="true"></canvas><button id="motion" type="button" hidden aria-label="Sett animasjon på pause"></button></div>
 </div>
 <section id="nivaaer"><div class="title"><h2>Fire nivåer. Én app.</h2><small>CTBA / Læringsløpet</small></div>
 <div class="levels">
-<article><span class="num">01 / Foundation</span><h3>Sjekk svaret</h3><p>Finn feil i et AI-svar. Skriv en bedre instruks og test den med nye tall.</p></article>
-<article><span class="num">02 / Builder</span><h3>Bygg appen</h3><p>Lag en app som summerer betalte ordre. Bruk Git og vis hvordan andre kan kjøre den.</p></article>
-<article><span class="num">03 / Engineer</span><h3>Koble på data</h3><p>Hent ordre fra et API, lagre dem i en database og test at samme ordre aldri telles to ganger.</p></article>
-<article><span class="num">04 / Architect</span><h3>Ta ansvar for drift</h3><p>Overvåk importen, simuler en feil og mål hvor raskt du kan gjenopprette løsningen.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="23" cy="23" r="16"/><path d="M35 35l14 14M13 24h5l4-10 5 18 3-8h5"/></svg><span class="num">01 / Foundation</span><h3>Sjekk svaret</h3><p>Finn feil i et AI-svar. Skriv en bedre instruks og test den med nye tall.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17 28 5l23 12-23 12zM5 28l23 12 23-12M5 39l23 12 23-12"/></svg><span class="num">02 / Builder</span><h3>Bygg appen</h3><p>Lag en app som summerer betalte ordre. Bruk Git og vis hvordan andre kan kjøre den.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="28" r="5"/><circle cx="45" cy="10" r="5"/><circle cx="45" cy="46" r="5"/><path d="M15 28h5c12 0 6-18 20-18M20 28c12 0 6 18 20 18M23 28h24"/></svg><span class="num">03 / Engineer</span><h3>Koble på data</h3><p>Hent ordre fra et API, lagre dem i en database og test at samme ordre aldri telles to ganger.</p></article>
+<article><svg aria-hidden="true" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="28" cy="28" r="21"/><circle cx="28" cy="28" r="12"/><path d="M28 1v13M28 42v13M1 28h13M42 28h13"/><circle cx="28" cy="28" r="3" fill="currentColor"/></svg><span class="num">04 / Architect</span><h3>Ta ansvar for drift</h3><p>Overvåk importen, simuler en feil og mål hvor raskt du kan gjenopprette løsningen.</p></article>
 </div></section>
-<section class="exercise" id="oppgave"><div><small>Oppgave 01 / 5 minutter</small><h2>Hva tok AI feil av?</h2><p>Du trenger bare et tekstfelt. Finn tre påstander i svaret og sjekk dem mot ordrene.</p></div>
-<div><p>Ordre A · 150 kr · betalt<br>Ordre B · 120 kr · fakturert, ubetalt<br>Ordre C · 50 kr · betalt</p>
-<blockquote>«Alle tre er betalt. Vi har mottatt 320 kr. Varene leveres fredag.»</blockquote>
-<p>Vis regnestykket og skriv et korrigert svar på maks to setninger. Del svaret i #utfordringer på Discord.</p>
-<details><summary>Vis løsningsforslag</summary><p>To ordre er betalt, A og C, med 150 + 50 = 200 kr totalt. Leveringsdatoen er ukjent.</p></details></div></section>
+<section class="exercise" id="oppgave"><div><small>Oppgave 01 / 5 minutter</small><h2>Hva tok AI feil av?</h2><p>Sjekk AI-svaret mot de tre ordrene. Trykk på hver påstand for å se hva du kan bevise.</p>
+<table class="orders" aria-label="Fiktive ordre"><tr><th>Ordre</th><th>Beløp</th><th>Status</th></tr><tr><td>A</td><td>150 kr</td><td>Betalt</td></tr><tr><td>B</td><td>120 kr</td><td>Fakturert, ubetalt</td></tr><tr><td>C</td><td>50 kr</td><td>Betalt</td></tr></table></div>
+<div class="review"><small>AI-svar / 3 påstander</small>
+<details><summary>«Alle tre er betalt.»</summary><p><strong>Feil.</strong> Bare A og C er betalt. For ordre B er fakturaen sendt, men pengene har ikke kommet inn.</p></details>
+<details><summary>«Vi har mottatt 320 kr.»</summary><p><strong>Feil.</strong> 320 kr er summen av alle ordrene. Vi har mottatt 150 + 50 = 200 kr.</p></details>
+<details><summary>«Varene leveres fredag.»</summary><p><strong>Ukjent.</strong> Ordrene inneholder ingen leveringsdato. Be om en leveringsbekreftelse før du lover en dato.</p></details>
+<p>Skriv et korrigert svar på maks to setninger og del regnestykket i <a href="https://discord.gg/pZDSAzxWQe">#utfordringer på Discord ↗</a></p></div></section>
 </main><footer><span>CTBA · Grunnlagt av Edin Nokto</span><a href="https://discord.gg/pZDSAzxWQe">Bli med på Discord ↗</a></footer></div>
 <script>
-const c=document.querySelector('canvas'),g=c.getContext('2d'),tau=2*Math.PI;
-g.translate(630,585);
-for(let x=-540;x<=540;x+=36)for(let y=-504;y<=504;y+=36){
-g.fillStyle='#393939';g.fillRect(x,y,2,2)}
-const curve=t=>[Math.sin(t)+2*Math.sin(2*t),Math.cos(t)-2*Math.cos(2*t),-Math.sin(3*t)];
-const norm=v=>v.map(x=>x/Math.hypot(...v)),cross=([a,b,c],[u,v,w])=>[b*w-c*v,c*u-a*w,a*v-b*u];
-const rings=[];
-for(let i=0;i<=144;i++){
-let t=tau*i/144,p=curve(t),a=norm(curve(t+.001).map((x,k)=>x-p[k])),b=norm(cross(a,[0,0,1])),d=cross(a,b);
-rings.push(Array.from({length:32},(_,j)=>{
-let u=j*tau/32,[x,y,z]=p.map((v,k)=>v+.635*(b[k]*Math.cos(u)+d[k]*Math.sin(u)));
-return [145*(x*.91-y*.415),145*(x*.415+y*.91+.22),z]}))}
-let faces=[];
-for(let i=0;i<144;i++)for(let j=0;j<32;j++){let n=(j+1)%32,q=[rings[i][j],rings[i+1][j],rings[i+1][n],rings[i][n]];faces.push({q,z:q.reduce((s,v)=>s+v[2],0)/4})}
-faces.sort((a,b)=>a.z-b.z);
-for(const {q,z} of faces){g.beginPath();q.forEach(([x,y])=>g.lineTo(x,y));g.closePath();g.fillStyle='#070707';g.fill();g.lineWidth=1.8;g.strokeStyle='rgba(255,255,255,'+(.62+.21*z)+')';g.stroke()}
-</script></body></html>
+(()=>{
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),button=document.querySelector('#motion');
+if(!ctx)return;
+const {sin,cos,PI,abs,min,max}=Math,T=2*PI;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let paused=reduce.matches,visible=true,raf=0,last=0,t=0,px=0,py=0,tx=0,ty=0;
+const mobile=matchMedia('(max-width:720px)').matches;
+const count=mobile?180:260,strands=mobile?32:48,points=[];
+const curve=u=>[sin(u)+2*sin(2*u),cos(u)-2*cos(2*u),-sin(3*u)];
+const unit=a=>a.map(v=>v/Math.hypot(...a));
+const cross=([a,b,c],[d,e,f])=>[b*f-c*e,c*d-a*f,a*e-b*d];
+// Parallel rings along a closed trefoil. Each strand winds once around its centreline.
+for(let i=0;i<count;i++){
+ const u=T*i/count,p=curve(u),a=unit(curve(u+.0001).map((v,k)=>v-p[k]));
+ const b=unit(cross(a,[0,0,1])),d=cross(a,b);
+ for(let j=0;j<strands;j++){
+  let v=j*T/strands+u+.32*sin(u*3),r=.64+.085*cos(6*v+3*u);
+  const [x,y,z]=p.map((n,k)=>n+r*(b[k]*cos(v)+d[k]*sin(v)));
+  points.push({x:x*.91-y*.415,y:x*.415+y*.91+.22,z,u,v,X:0,Y:0,Z:0});
+ }
+}
+let seed=701;
+function random(){seed=seed*16807%2147483647;return seed/2147483647}
+const dust=Array.from({length:360},()=>[random()*T,105+random()*195,random()]);
+const buckets=Array.from({length:12},()=>[]);
+function glow(x,y,r,alpha){
+ const grad=ctx.createRadialGradient(x,y,0,x,y,r);
+ grad.addColorStop(0,'rgba(255,255,255,'+alpha+')');grad.addColorStop(1,'rgba(255,255,255,0)');
+ ctx.fillStyle=grad;ctx.fillRect(x-r,y-r,2*r,2*r);
+}
+function draw(){
+ const S=canvas.width/640;
+ ctx.setTransform(S,0,0,S,canvas.width/2,canvas.height/2);
+ ctx.clearRect(-321,-321,642,642);
+ const rx=.28*sin(t*.43)+py*.36,ry=.49*sin(t*.32)+px*.4,rz=.18*sin(t*.48)+.075*t;
+ const ax=cos(rx),bx=sin(rx),ay=cos(ry),by=sin(ry),az=cos(rz),bz=sin(rz);
+ ctx.fillStyle='#fff';
+ for(const [a,r,k] of dust){
+  let v=a+t*(.012+.065*k);
+  ctx.globalAlpha=.1+.45*k*k;
+  ctx.fillRect(cos(v)*r,sin(v)*r*.94,.55+k,.55+k);
+ }
+ ctx.globalAlpha=1;
+ ctx.strokeStyle='#ffffff20';ctx.lineWidth=.7;
+ for(let i=0;i<2;i++){
+  ctx.beginPath();ctx.ellipse(0,0,290,208+i*43,rz+.54-i*1.2,0,T);ctx.stroke();
+ }
+ for(const b of buckets)b.length=0;
+ for(let n=0;n<points.length;n++){
+  const p=points[n],x=p.x*ay+p.z*by,z=p.z*ay-p.x*by,y=p.y*ax-z*bx;
+  p.Z=z*ax+p.y*bx;
+  const scale=68*(1+.04*p.Z);
+  p.X=(x*az-y*bz)*scale;p.Y=(y*az+x*bz)*scale;
+  const wave=cos(p.u*3-t*1.65+.36*sin(p.v*2));
+  const light=.38+.13*p.Z+.21*cos(p.v*3+p.u-t*.45)+.52*Math.pow(max(0,wave),14);
+  buckets[min(11,max(0,Math.floor(light*11)))].push(n);
+ }
+ // Draw bundled light filaments and the nodes on each filament in brightness bands.
+ for(let i=0;i<12;i++){
+  const b=buckets[i],l=(i+1)/12;
+  ctx.strokeStyle='rgba(235,241,247,'+(.034+.54*l*l)+')';ctx.lineWidth=.45+l*.55;
+  ctx.beginPath();
+  for(const n of b){
+   const p=points[n],q=points[(n+strands)%points.length];
+   ctx.moveTo(p.X,p.Y);ctx.lineTo(q.X,q.Y);
+   if(n%(strands*10)<strands && n%2===0){
+    let m=points[n+1];ctx.moveTo(p.X,p.Y);ctx.lineTo(m.X,m.Y);
+   }
+  }
+  ctx.stroke();
+  ctx.fillStyle='rgba(250,252,255,'+(.08+.92*l*l)+')';
+  const s=.53+l*l*1.38;
+  for(const n of b){const p=points[n];ctx.fillRect(p.X-s/2,p.Y-s/2,s,s)}
+ }
+ for(let i=0;i<10;i++){
+  let f=(t*(.03+.004*i)+i*.103)*count,j=(i*7)%strands;
+  let a=points[(Math.floor(f)%count)*strands+j],b=points[((Math.floor(f)+1)%count)*strands+j];
+  let x=a.X+(b.X-a.X)*(f%1),y=a.Y+(b.Y-a.Y)*(f%1);
+  glow(x,y,17,.36);glow(x,y,6,.9);ctx.fillStyle='white';ctx.beginPath();ctx.arc(x,y,1.9,0,T);ctx.fill();
+ }
+}
+function frame(now){
+ if(now-last>=(mobile?40:32)){
+  t+=last?min(.08,(now-last)/1000):0;last=now;
+  px+=(tx-px)*.09;py+=(ty-py)*.09;draw();
+ }
+ raf=requestAnimationFrame(frame);
+}
+function sync(){
+ cancelAnimationFrame(raf);last=0;
+ button.hidden=false;button.setAttribute('aria-label',paused?'Start animasjon':'Sett animasjon på pause');
+ button.classList.toggle('off',paused);
+ if(!document.hidden&&visible){draw();if(!paused)raf=requestAnimationFrame(frame)}
+}
+canvas.addEventListener('pointermove',e=>{
+ if(e.pointerType!=='mouse'||paused)return;
+ const r=canvas.getBoundingClientRect();tx=(e.clientX-r.left)/r.width-.5;ty=(e.clientY-r.top)/r.height-.5
+});
+canvas.addEventListener('pointerleave',()=>{tx=ty=0});
+button.addEventListener('click',()=>{paused=!paused;sync()});
+reduce.addEventListener('change',()=>{paused=reduce.matches;sync()});
+document.addEventListener('visibilitychange',sync);
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(canvas);
+sync();
+})();
+</script>
+</body></html>
